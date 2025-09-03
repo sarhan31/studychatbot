@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Study Buddy</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/your-fontawesome-key.js" crossorigin="anonymous"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+</head>
+<body>
+
+  <!-- Login Page -->
+  <div class="login-page">
+    <div class="login-container">
+      <h1>AI Study Buddy</h1>
+      <p>Smart. Fast. Student-first.<br>Sign in to continue</p>
+
+      <input type="text" id="student-name" placeholder="Student name e.g. Aisha">
+      <input type="text" id="student-class" placeholder="Class / Subject (optional)">
+      <button id="login-btn">Get Started</button>
+      <button id="guest-btn">Continue as Guest</button>
+    </div>
+  </div>
+
+  <!-- Welcome Page -->
+  <div class="welcome-page" style="display:none;">
+    <h1>Welcome to AI Study Buddy 🚀</h1>
+    <p>Your personal study assistant is loading...</p>
+  </div>
+
+  <!-- Main App -->
+  <div class="app" style="display:none;">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h2>Upload</h2>
+      <div class="upload-options">
+        <button class="upload-btn" data-type="pdf"><i class="fas fa-file-pdf"></i> PDF</button>
+        <button class="upload-btn" data-type="json"><i class="fas fa-code"></i> JSON</button>
+        <button class="upload-btn" data-type="folder"><i class="fas fa-folder-open"></i> Folder</button>
+      </div>
+    </div>
+
+    <!-- Chat Section -->
+    <div class="chat-container">
+      <div class="messages"></div>
+      <div class="input-area">
+        <input type="text" id="user-input" placeholder="Type your question...">
+        <button id="send-btn"><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
